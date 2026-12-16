@@ -26,7 +26,7 @@ export default async function Home() {
             border: '1px solid #333',
             borderRadius: 6,
             color: '#ededed',
-            fontSize: '0.9rem'
+            fontSize: '0.9rem',
           }}
         />
         <textarea
@@ -41,7 +41,7 @@ export default async function Home() {
             borderRadius: 6,
             color: '#ededed',
             fontSize: '0.9rem',
-            resize: 'vertical'
+            resize: 'vertical',
           }}
         />
         <button
@@ -55,7 +55,7 @@ export default async function Home() {
             fontWeight: 600,
             fontSize: '0.9rem',
             cursor: 'pointer',
-            alignSelf: 'flex-start'
+            alignSelf: 'flex-start',
           }}
         >
           Create post
@@ -73,7 +73,7 @@ export default async function Home() {
                 padding: '1rem',
                 background: '#1a1a1a',
                 border: '1px solid #262626',
-                borderRadius: 8
+                borderRadius: 8,
               }}
             >
               <h2 style={{ fontSize: '1.1rem', fontWeight: 600, marginBottom: '0.375rem' }}>{post.title}</h2>
@@ -84,7 +84,7 @@ export default async function Home() {
                   month: 'short',
                   day: 'numeric',
                   hour: '2-digit',
-                  minute: '2-digit'
+                  minute: '2-digit',
                 })}
               </time>
             </li>

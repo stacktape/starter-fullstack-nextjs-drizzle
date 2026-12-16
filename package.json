@@ -2,6 +2,12 @@
   "name": "fullstack-nextjs-drizzle",
   "version": "1.0.0",
   "private": true,
+  "overrides": {
+    "@esbuild-kit/core-utils": {
+      "esbuild": "^0.25.12"
+    },
+    "postcss": "^8.5.23"
+  },
   "bugs": {
     "url": "https://github.com/stacktape/stacktape/issues"
   },
@@ -11,8 +17,8 @@
     "build": "next build"
   },
   "dependencies": {
-    "drizzle-orm": "^0.44.0",
-    "next": "15.4.6",
+    "drizzle-orm": "^0.45.4",
+    "next": "^15.5.29",
     "postgres": "^3.4.5",
     "react": "18.3.1",
     "react-dom": "18.3.1"
@@ -22,7 +28,7 @@
     "@types/react": "^18.3.12",
     "@types/react-dom": "^18.3.1",
     "drizzle-kit": "^0.31.0",
-    "stacktape": "^3.4.0",
+    "stacktape": "^4.0.0-0",
     "typescript": "^5.7.0"
   }
 }
